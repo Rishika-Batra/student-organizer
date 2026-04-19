@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+<<<<<<< HEAD
 import 'package:flutter/services.dart';
 
 void main() {
@@ -799,10 +800,34 @@ class _TasksTabState extends State<TasksTab> {
                   itemBuilder: (context, index) => _TaskCard(task: _appState.tasks[index]),
                 ),
         );
+=======
+import 'theme/app_theme.dart';
+import 'screens/home_screen.dart';
+import 'screens/add_task_screen.dart';
+
+void main() {
+  runApp(const StudentOrganizerApp());
+}
+
+class StudentOrganizerApp extends StatelessWidget {
+  const StudentOrganizerApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Smart Student Organizer',
+      theme: AppTheme.lightTheme,
+      debugShowCheckedModeBanner: false,
+      initialRoute: '/',
+      routes: {
+        '/': (context) => const HomeScreen(),
+        '/addTask': (context) => const AddTaskScreen(),
+>>>>>>> 0b0df0b60fbc7887448402819477fd433bdb4dbb
       },
     );
   }
 }
+<<<<<<< HEAD
 
 class _TaskCard extends StatelessWidget {
   final Task task;
@@ -1381,3 +1406,5 @@ class _AddNoteScreenState extends State<AddNoteScreen> {
     );
   }
 } // ← closes _AddNoteScreenState / AddNoteScreen
+=======
+>>>>>>> 0b0df0b60fbc7887448402819477fd433bdb4dbb

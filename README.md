@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # app1
+=======
+# student_organizer
+>>>>>>> 0b0df0b60fbc7887448402819477fd433bdb4dbb
 
 A new Flutter project.
 

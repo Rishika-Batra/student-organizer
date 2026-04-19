@@ -8,6 +8,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+<<<<<<< HEAD
 import 'package:app1/main.dart';
 
 void main() {
@@ -26,5 +27,16 @@ void main() {
     // Verify that our counter has incremented.
     expect(find.text('0'), findsNothing);
     expect(find.text('1'), findsOneWidget);
+=======
+import 'package:student_organizer/main.dart';
+
+void main() {
+  testWidgets('StudentOrganizerApp loads smoke test', (WidgetTester tester) async {
+    // Build our app and trigger a frame.
+    await tester.pumpWidget(const StudentOrganizerApp());
+
+    // Verify that our app renders successfully
+    expect(find.byType(MaterialApp), findsOneWidget);
+>>>>>>> 0b0df0b60fbc7887448402819477fd433bdb4dbb
   });
 }

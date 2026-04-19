@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "app1",
     "short_name": "app1",
+=======
+    "name": "student_organizer",
+    "short_name": "student_organizer",
+>>>>>>> 0b0df0b60fbc7887448402819477fd433bdb4dbb
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

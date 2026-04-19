@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="app1"
+=======
+        android:label="student_organizer"
+>>>>>>> 0b0df0b60fbc7887448402819477fd433bdb4dbb
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
